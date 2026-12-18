@@ -1,0 +1,7 @@
+# Session minutes should stay local
+MINUTES.md
+.agents/MINUTES.md
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
